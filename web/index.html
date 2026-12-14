@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asekkil · Five readers of Tifinagh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tifinagh&family=Unbounded:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="band top">
+  <p class="mark" aria-hidden="true">ⴰⵙⴽⴽⵉⵍ</p>
+  <h1>Write on the stone. Five machines will try to read it.</h1>
+  <p class="lede">Tifinagh has been carved into rock across North Africa for over two thousand years.
+    Draw a letter on the stone, or pick one below, and five neural networks trained on handwritten Amazigh letters will read it.</p>
+  <nav class="tabs" id="scriptTabs" aria-label="Script" hidden></nav>
+</header>
+
+<main>
+  <section class="band stage" id="stage" aria-label="Write a letter">
+    <div class="slab-col">
+      <div class="slab-wrap">
+        <canvas id="slab" width="560" height="560" aria-label="Stone slab: draw one Tifinagh letter here"></canvas>
+        <p class="slab-hint" id="hint">Draw one letter here</p>
+      </div>
+      <div class="slab-bar">
+        <button id="clear" type="button">Wipe the stone</button>
+        <span class="seen-wrap"><canvas id="seen" width="56" height="56"></canvas><span>what the readers see</span></span>
+      </div>
+    </div>
+    <div class="readers-col">
+      <p class="verdict" id="verdict" aria-live="polite">Loading the readers…</p>
+      <ol class="readers" id="readers"></ol>
+    </div>
+  </section>
+
+  <section class="band frieze-band" aria-labelledby="friezeTitle">
+    <h2 id="friezeTitle">Or pick a letter</h2>
+    <div class="frieze" id="frieze" role="group" aria-label="Tifinagh letters"></div>
+  </section>
+
+  <section class="band about" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle">About this work</h2>
+    <p>Asekkil (ⴰⵙⴽⴽⵉⵍ, "letter") builds on the MSc Data Science dissertation <em>Enhancing Handwritten Character
+      Recognition for Berber Scripts Using Deep Learning Techniques</em> (UWE Bristol) by Daryne Bouadi.</p>
+    <p class="links"><a href="https://github.com/daryne01/Asekkil">Code and models</a>
+      <a href="https://github.com/daryne01/OCR-using-Deep-Learning">Original thesis code</a></p>
+    <p class="credit">Data: Berber-MNIST, Amazigh Language and Culture Research Centre, Bejaia, Algeria (derived from EMNIST).</p>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
