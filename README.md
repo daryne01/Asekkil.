@@ -14,7 +14,7 @@ The question: **how much accuracy do you give up as the model gets smaller and f
 ## Quick start (Windows CMD)
 
 ```bat
-git clone https://github.com/daryne01/Asekkil.git
+git clone https://github.com/daryne01/Asekkil..git Asekkil
 cd Asekkil\web
 python -m http.server 8000
 ```
@@ -31,7 +31,7 @@ On macOS/Linux, use the same commands with `/` instead of `\`.
 
 ## Live page
 
-Once GitHub Pages is switched on, the page is at **https://daryne01.github.io/Asekkil/**.
+Once GitHub Pages is switched on, the page is at **https://daryne01.github.io/Asekkil./**.
 One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 After that, every push that changes `web/` redeploys it automatically (`.github/workflows/pages.yml`).
 
@@ -119,6 +119,21 @@ docs/demo.gif           the recording at the top of this README
 web/                    static page (index.html, app.js, style.css) + exported models
 ROADMAP.md              what comes next
 ```
+
+## Related projects
+
+This repository is one of the Amazigh OCR repositories; the overview is in [Amazigh-OCR](https://github.com/daryne01/Amazigh-OCR).
+
+| Repository | Role |
+|---|---|
+| [Amazigh-OCR](https://github.com/daryne01/Amazigh-OCR) | Overview of all repositories |
+| [OCR-using-Deep-Learning](https://github.com/daryne01/OCR-using-Deep-Learning) | Original MSc dissertation: character classifier comparison |
+| [tifinagh-ocr](https://github.com/daryne01/tifinagh-ocr) | Follow-up pipeline; superseded by Document Intelligence |
+| **Asekkil.** (this repository) | In-browser study of model size against accuracy |
+| [Amazigh-Document-intelligence-OCR](https://github.com/daryne01/Amazigh-Document-intelligence-OCR) | Shared recognition engine (`amazigh-ocr`), CLI and Document Studio |
+| [Amazigh-OCR-Benchmark](https://github.com/daryne01/Amazigh-OCR-Benchmark) | Evaluation across typefaces, weights, regional styles and image conditions |
+
+Amazigh Document Intelligence is the shared recognition engine. Other projects use its released versions rather than copies of its code. Amazigh-OCR, Amazigh-Document-intelligence-OCR and Amazigh-OCR-Benchmark are private at present.
 
 ## Data
 
