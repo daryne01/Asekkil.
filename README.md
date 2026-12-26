@@ -137,6 +137,8 @@ Amazigh Document Intelligence is the shared recognition engine. Other projects u
 
 ## Data
 
-Trained on Berber-MNIST (Amazigh Language and Culture Research Centre, Bejaia, Algeria; derived from EMNIST).
-The dataset is not included here. Its licence is not stated in the copy used, so check before redistributing
-images or trained weights.
+Trained on Berber-MNIST (Amazigh Language and Culture Research Centre, Bejaia, Algeria), published on
+[Kaggle](https://www.kaggle.com/datasets/muqran/the-berbermnist-dataset) and listed there as CC0 (checked 26 December 2026).
+The Tifinagh images come from AMHCD (Es Saady et al., 2011) and the Latin images from EMNIST. The reuse terms of AMHCD
+have not been confirmed, so check them before redistributing images or trained weights. The full dataset is not included
+here; the page contains a small set of sample characters and the five trained models.
